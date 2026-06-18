@@ -1,2 +1,9 @@
-# Spaceborne_Notebooks
-Python and Jupyter notebooks implementing workflows to generate wall-to-wall forest attribute maps (canopy height, AGB, canopy cover) using spaceborne remote sensing data.
+[![NSF-1948997](https://img.shields.io/badge/NSF-2409885-blue.svg)](https://nsf.gov/awardsearch/showAward?AWD_ID=2409885) [![NSF-2409886](https://img.shields.io/badge/NSF-2409886-blue.svg)](https://nsf.gov/awardsearch/showAward?AWD_ID=2409886) [![NSF-2409887](https://img.shields.io/badge/NSF-2409887-blue.svg)](https://nsf.gov/awardsearch/showAward?AWD_ID=2409887)
+
+# OpenForest4D Spaceborne Computational Notebooks
+
+Python and Jupyter notebooks implementing workflows to generate wall-to-wall forest attribute maps (e.g., above ground biomass, canopy height and cover) at 30-meter resolution derived from spaceborne remote sensing data.
+
+
+
+OpenForest4D is funded by NSF awards 2409885, 2409886 & 2409887.
